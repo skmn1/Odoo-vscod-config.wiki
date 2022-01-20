@@ -1,5 +1,5 @@
-Odoo developers sturuggle a lot, since testing every change after modifiying the python part of the project requires a restart of the odoo service from the task manager and then an upgrade of the application from the app page.
-In this projet, we will help you not only start, restart, and close the odoo service from the visual studio code editor, but also debug the python part.
+Odoo developers struggle a lot, since testing every change after modifying the python part of the project requires a restart of the odoo service from the task manager and then an upgrade of the application from the app page.
+In this projet, we will help you not only start, restart, and close the odoo service from the Visual Studio Code editor, but also debug the python part.
 
 
 
@@ -11,6 +11,8 @@ In this projet, we will help you not only start, restart, and close the odoo ser
 
 1.  Stop the odoo service from the task manager
 
-1. Now we are good to go, you can run the service from vs code by clicking the run button (the green triangle)
+1. Now we are good to go, you can run the service from vs code by clicking the run button (the green triangle, see the follwing screenshot)
+
+
 
 1. Refresh your odoo tab in your browser and check if everything works fine
