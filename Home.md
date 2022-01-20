@@ -17,3 +17,5 @@ In this projet, we will help you not only start, restart, and close the odoo ser
 
 
 1. Refresh your odoo tab in your browser and check if everything works fine
+
+![debug](https://github.com/skmn1/Odoo-vscod-config/blob/main/debug.PNG)
