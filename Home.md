@@ -7,11 +7,11 @@ In this projet, we will help you not only start, restart, and close the odoo ser
 ![config](https://github.com/skmn1/Odoo-vscod-config/blob/main/addconfig.PNG)
 1.  Copy/paste the content of the launch.json file given in the code section of this project (change the paths of the required files if necessary)
 
-1.  Now find the file odoo.conf under the odoo xx folder. Open it and comment the line "_logfile = C:\Program Files (x86)\Odoo 12.0\server\odoo.log_" by adding a # at the beginning of the line (python comment)
+1.  Now find the file odoo.conf under the "odoo xx/server" folder. Open it and comment the line "_logfile = C:\Program Files (x86)\Odoo 12.0\server\odoo.log_" by adding a # at the beginning of the line (python comment)
 
 1.  Stop the odoo service from the task manager
 
-1. Now we are good to go, you can run the service from vs code by clicking the run button (the green triangle, see the follwing screenshot)
+1. Now we are good to go, you can run the service from vs code by clicking the run button (the green triangle, see the following screenshot)
 ![run](https://github.com/skmn1/Odoo-vscod-config/blob/main/run1.PNG)
 
 
