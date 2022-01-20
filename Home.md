@@ -8,6 +8,7 @@ In this projet, we will help you not only start, restart, and close the odoo ser
 1.  Copy/paste the content of the launch.json file given in the code section of this project (change the paths of the required files if necessary)
 
 1.  Now find the file odoo.conf under the "odoo xx/server" folder. Open it and comment the line "_logfile = C:\Program Files (x86)\Odoo 12.0\server\odoo.log_" by adding a # at the beginning of the line (python comment)
+![odooconffile](https://github.com/skmn1/Odoo-vscod-config/blob/main/odooconf.PNG)
 
 1.  Stop the odoo service from the task manager
 
