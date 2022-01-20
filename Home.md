@@ -12,7 +12,7 @@ In this projet, we will help you not only start, restart, and close the odoo ser
 1.  Stop the odoo service from the task manager
 
 1. Now we are good to go, you can run the service from vs code by clicking the run button (the green triangle, see the follwing screenshot)
-![run](https://github.com/skmn1/Odoo-vscod-config/blob/main/run.PNG)
+![run](https://github.com/skmn1/Odoo-vscod-config/blob/main/run1.PNG)
 
 
 1. Refresh your odoo tab in your browser and check if everything works fine
